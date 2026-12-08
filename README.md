@@ -4,6 +4,8 @@ An interactive D3.js dashboard for exploring which movie projects are most
 likely to earn back their budget. The dashboard is designed for independent
 film producers and can be hosted as a static site with GitHub Pages.
 
+View it [here](https://ahaan0502.github.io/COMPSCI-571/).
+
 ## Data source
 
 The project uses the [TMDB 5000 Movie Dataset on Kaggle](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata):
